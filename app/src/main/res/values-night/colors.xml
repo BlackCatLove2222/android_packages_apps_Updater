@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="theme_primary">#2A1E24</color>
+    <color name="theme_primary_dark">#241A20</color>
+    <color name="theme_accent">#F77CA9</color>
+    <color name="background">@android:color/system_neutral1_900</color>
+    <color name="toolbar_collapsed">#3A2731</color>
+
+    <color name="inverted">#f5f5f5</color>
+</resources>

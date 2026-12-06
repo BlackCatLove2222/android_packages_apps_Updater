@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- nekoOS 1.0 design D stage strings (Japanese) -->
+<resources>
+    <string name="neko_title_system_update">システムアップデート</string>
+    <string name="neko_info_version_value">nekoOS %1$s</string>
+    <string name="neko_info_version">バージョン</string>
+    <string name="neko_info_base">ベース</string>
+    <string name="neko_info_build_date">ビルド日</string>
+    <string name="neko_info_last_check">最終確認</string>
+    <string name="neko_info_last_check_value">%1$s（%2$s）</string>
+    <string name="neko_checking_title">アップデートを確認しています</string>
+    <string name="neko_checking_sub">nekoOS のサーバーに問い合わせ中…</string>
+    <string name="neko_uptodate_title">最新の状態です</string>
+    <string name="neko_uptodate_sub">nekoOS %1$s</string>
+    <string name="neko_available_title">nekoOS %1$s が利用可能です</string>
+    <string name="neko_available_sub">%1$s・インストール中も端末を使えます</string>
+    <string name="neko_changelog_title">変更内容</string>
+    <string name="neko_changelog_source">GitHub Releases より</string>
+    <string name="neko_changelog_body">・nekoOS %1$s（%2$s）\n・ダウンロードサイズ: %3$s\n詳しい変更内容は GitHub Releases をご覧ください</string>
+    <string name="neko_auto_install_title">夜間に自動インストール</string>
+    <string name="neko_auto_install_sub">Wi-Fi・充電中のみ / 2:00〜4:00</string>
+    <string name="neko_downloading_title">ダウンロード中</string>
+    <string name="neko_paused_title">ダウンロードを一時停止中</string>
+    <string name="neko_verifying_title">署名を検証しています</string>
+    <string name="neko_installing_title">インストール中</string>
+    <string name="neko_install_ready_title">nekoOS %1$s のインストール準備ができました</string>
+    <string name="neko_blocked_sub">このアップデートはこの端末にインストールできません</string>
+    <string name="neko_reboot_ready_title">再起動の準備ができました</string>
+    <string name="neko_reboot_ready_sub">約30秒で完了します</string>
+    <string name="neko_trust_verified">nekoOS の署名鍵で検証しました</string>
+    <string name="neko_fallback_note">起動に失敗した場合は自動で %1$s に戻ります</string>
+    <string name="neko_step_download">ダウンロード</string>
+    <string name="neko_step_verify">署名検証</string>
+    <string name="neko_step_install">インストール</string>
+    <string name="neko_btn_checking">確認中…</string>
+    <string name="neko_btn_recheck">もう一度確認</string>
+    <string name="neko_btn_later">あとで</string>
+    <string name="neko_btn_download">ダウンロード</string>
+    <string name="neko_btn_pause">一時停止</string>
+    <string name="neko_btn_resume">再開</string>
+    <string name="neko_btn_delete">削除</string>
+    <string name="neko_btn_install">インストール</string>
+    <string name="neko_btn_verifying">検証中…</string>
+    <string name="neko_btn_cancel">キャンセル</string>
+    <string name="neko_btn_info">詳細</string>
+    <string name="neko_btn_reboot_now">今すぐ再起動</string>
+    <string name="neko_btn_reboot_tonight">今夜 2:00</string>
+    <string name="neko_night_reboot_scheduled">今夜2:00に再起動します</string>
+</resources>

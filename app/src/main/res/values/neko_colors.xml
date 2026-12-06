@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- nekoOS 1.0 design D colors (light) -->
+<resources>
+    <color name="neko_screen_bg">#FAF3F5</color>
+    <color name="neko_card_bg">#F6E7ED</color>
+    <color name="neko_card_trust">#F8C9DA</color>
+    <color name="neko_plum">#3C1F1B</color>
+    <color name="neko_text_sub">#75615C</color>
+    <color name="neko_chip_active_bg">#B83A6E</color>
+    <color name="neko_chip_active_text">#FFFFFF</color>
+    <color name="neko_chip_inactive_bg">#F1DEE6</color>
+    <color name="neko_chip_inactive_text">#3C1F1B</color>
+    <color name="neko_btn_primary_bg">#B83A6E</color>
+    <color name="neko_btn_secondary_bg">#F3D3DF</color>
+    <color name="neko_pill_bg">#F1DEE6</color>
+    <color name="neko_divider">#1F3C1F1B</color>
+    <color name="neko_switch_off_fill">#EDDCE2</color>
+    <color name="neko_switch_off_stroke">#96737E</color>
+</resources>

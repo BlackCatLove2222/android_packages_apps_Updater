@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- nekoOS 1.0 design D stage strings (English) -->
+<resources>
+    <string name="neko_title_system_update">System update</string>
+    <string name="neko_info_version_value">nekoOS %1$s</string>
+    <string name="neko_info_version">Version</string>
+    <string name="neko_info_base">Base</string>
+    <string name="neko_info_build_date">Build date</string>
+    <string name="neko_info_last_check">Last checked</string>
+    <string name="neko_info_last_check_value">%1$s (%2$s)</string>
+    <string name="neko_checking_title">Checking for updates</string>
+    <string name="neko_checking_sub">Asking the nekoOS server…</string>
+    <string name="neko_uptodate_title">You\'re up to date</string>
+    <string name="neko_uptodate_sub">nekoOS %1$s</string>
+    <string name="neko_available_title">nekoOS %1$s is available</string>
+    <string name="neko_available_sub">%1$s · you can keep using your device while it installs</string>
+    <string name="neko_changelog_title">What\'s new</string>
+    <string name="neko_changelog_source">from GitHub Releases</string>
+    <string name="neko_changelog_body">• nekoOS %1$s (%2$s)\n• Download size: %3$s\nSee GitHub Releases for the full notes.</string>
+    <string name="neko_auto_install_title">Install automatically at night</string>
+    <string name="neko_auto_install_sub">Wi-Fi · while charging / 2:00–4:00</string>
+    <string name="neko_downloading_title">Downloading</string>
+    <string name="neko_paused_title">Download paused</string>
+    <string name="neko_verifying_title">Verifying signature</string>
+    <string name="neko_installing_title">Installing</string>
+    <string name="neko_install_ready_title">nekoOS %1$s is ready to install</string>
+    <string name="neko_blocked_sub">This update can\'t be installed on this device.</string>
+    <string name="neko_reboot_ready_title">Ready to restart</string>
+    <string name="neko_reboot_ready_sub">Takes about 30 seconds</string>
+    <string name="neko_trust_verified">Verified with the nekoOS signing key</string>
+    <string name="neko_fallback_note">If it fails to boot, your device automatically returns to %1$s.</string>
+    <string name="neko_step_download">Download</string>
+    <string name="neko_step_verify">Verify</string>
+    <string name="neko_step_install">Install</string>
+    <string name="neko_btn_checking">Checking…</string>
+    <string name="neko_btn_recheck">Check again</string>
+    <string name="neko_btn_later">Later</string>
+    <string name="neko_btn_download">Download</string>
+    <string name="neko_btn_pause">Pause</string>
+    <string name="neko_btn_resume">Resume</string>
+    <string name="neko_btn_delete">Delete</string>
+    <string name="neko_btn_install">Install</string>
+    <string name="neko_btn_verifying">Verifying…</string>
+    <string name="neko_btn_cancel">Cancel</string>
+    <string name="neko_btn_info">Details</string>
+    <string name="neko_btn_reboot_now">Restart now</string>
+    <string name="neko_btn_reboot_tonight">Tonight 2:00</string>
+    <string name="neko_night_reboot_scheduled">Your device will restart tonight at 2:00</string>
+</resources>

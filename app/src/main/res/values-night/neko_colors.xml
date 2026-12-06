@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- nekoOS 1.0 design D colors (night overrides) -->
+<resources>
+    <color name="neko_screen_bg">#1D1216</color>
+    <color name="neko_card_bg">#2E1E26</color>
+    <color name="neko_card_trust">#4A2438</color>
+    <color name="neko_plum">#F3E3E9</color>
+    <color name="neko_text_sub">#C4A9B4</color>
+    <color name="neko_chip_inactive_bg">#3A2731</color>
+    <color name="neko_chip_inactive_text">#F3E3E9</color>
+    <color name="neko_btn_secondary_bg">#3A2731</color>
+    <color name="neko_pill_bg">#3A2731</color>
+    <color name="neko_divider">#1FFFFFFF</color>
+    <color name="neko_switch_off_fill">#3A2A32</color>
+</resources>
